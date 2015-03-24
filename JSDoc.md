@@ -3,17 +3,19 @@
 **Members**
 
 * [class: Tweemat](#Tweemat)
-  * [new Tweemat(tweet)](#new_Tweemat)
+  * [new Tweemat(tweet, [options])](#new_Tweemat)
   * [tweemat.createLink(text, replacements)](#Tweemat#createLink)
   * [tweemat.getReplacements(entity, type)](#Tweemat#getReplacements)
   * [tweemat.linkAllEntities()](#Tweemat#linkAllEntities)
   * [tweemat.linkAllOfEntity(type)](#Tweemat#linkAllOfEntity)
 
 <a name="new_Tweemat"></a>
-##new Tweemat(tweet)
+##new Tweemat(tweet, [options])
 **Params**
 
 - tweet `object` - A single tweet JSON representation from the Twitter API.  
+- \[options\] `object` - Options hash.  
+  - \[linkToBlank=false\] `boolean` - Give links a `target="_blank"` attribute.  
 
 <a name="Tweemat#createLink"></a>
 ##tweemat.createLink(text, replacements)
